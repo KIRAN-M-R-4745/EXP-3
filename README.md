@@ -50,10 +50,12 @@ To control the status of the given lamp by using two-way switches.
 *[ Insert the direct connection circuit diagram here ]*
 
 **Figure 1:** Staircase wiring – direct connection
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/c1812b02-c8d0-49e7-8d0a-881fb65809e9" />
 
 ### Tabulation 1: Truth table – direct connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/715e79e5-507f-47a6-b665-40b351eb3e6d" />
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
@@ -69,10 +71,12 @@ To control the status of the given lamp by using two-way switches.
 *[ Insert the cross connection circuit diagram here ]*
 
 **Figure 2:** Staircase wiring – cross connection
+<img width="1280" height="740" alt="image" src="https://github.com/user-attachments/assets/6970f641-5f5a-4a43-95dc-a9129ab75612" />
 
 ### Tabulation 2: Truth table – cross connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1280" height="904" alt="image" src="https://github.com/user-attachments/assets/6ea37c6f-648b-4247-bcb4-e23d218e3cc7" />
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
