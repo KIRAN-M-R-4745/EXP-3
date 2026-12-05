@@ -57,12 +57,6 @@ To control the status of the given lamp by using two-way switches.
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/715e79e5-507f-47a6-b665-40b351eb3e6d" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## B. CROSS CONNECTION
 
