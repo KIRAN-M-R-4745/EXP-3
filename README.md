@@ -72,12 +72,6 @@ To control the status of the given lamp by using two-way switches.
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 <img width="1280" height="904" alt="image" src="https://github.com/user-attachments/assets/6ea37c6f-648b-4247-bcb4-e23d218e3cc7" />
 
-| S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
-|:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
 
 ## SIMULATION USING PROTEUS
 
