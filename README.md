@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |KIRAN | **Reg. No.:** |260168835 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 5/12/2026| **Batch / Section:** |260ODJ102 |
 
 ---
 
